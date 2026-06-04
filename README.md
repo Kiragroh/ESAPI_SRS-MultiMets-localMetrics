@@ -1,4 +1,8 @@
 # ESAPI_SRS-MultiMets-localMetrics
+## General ESAPI Guidance
+
+For current build/runtime notes, clinical-safety reminders, stand-alone threading rules, write-enabled script governance, and ESAPI 18.x considerations, see [`docs/ESAPI_GENERAL_NOTES.md`](docs/ESAPI_GENERAL_NOTES.md).
+
 Simplified version of a ESAPI script to calculate local plan quality metrics for SRS cases with multiple lesions
 
 (Single-File-Plugin for testing on TBox)
